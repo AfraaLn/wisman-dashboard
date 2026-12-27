@@ -58,5 +58,4 @@ Semua grafik berubah sesuai tahun yang dipilih.
 <img src="screenshots/smartphone.png" width="320" alt="Dashboard di smartphone">
 
 ## Link Deployment
-
-Dashboard dapat diakses melalui: (isi dengan link Vercel setelah deploy)
+Dashboard dapat diakses melalui: https://wisman-dashboard.vercel.app/
