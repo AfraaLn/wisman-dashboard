@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kunjungan Wisatawan Mancanegara ke Indonesia</title>
+    <meta
+      name="description"
+      content="Dashboard kunjungan wisatawan mancanegara ke Indonesia menurut pintu masuk, Januari 2024 sampai Oktober 2026."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230f3d47'/><path d='M7 22l6-7 4 4 8-10' fill='none' stroke='%23ffb38a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="isi">
+        <div class="kepala">
+          <div>
+            <h1>Kunjungan Wisatawan Mancanegara ke Indonesia</h1>
+            <p>Jumlah kunjungan setiap bulan menurut pintu masuk udara, laut, dan darat.</p>
+          </div>
+          <div id="pilih-tahun" class="tahun" role="group" aria-label="Pilih tahun"></div>
+        </div>
+        <dl id="ringkasan" class="ringkasan" aria-live="polite"></dl>
+      </div>
+    </header>
+
+    <main class="isi grid">
+      <section class="panel lebar">
+        <div class="judul">
+          <h2 id="judul-line"></h2>
+          <label>Pintu masuk <select id="pilih-pintu"></select></label>
+        </div>
+        <p class="sub" id="sub-line"></p>
+        <ul id="legenda-line" class="legenda"></ul>
+        <div class="kanvas k-line"><canvas id="c-line" role="img"></canvas></div>
+      </section>
+
+      <section class="panel sempit">
+        <h2 id="judul-pie"></h2>
+        <p class="sub" id="sub-pie"></p>
+        <div class="kanvas k-pie"><canvas id="c-pie" role="img"></canvas></div>
+        <ul id="legenda-pie" class="legenda tegak"></ul>
+      </section>
+
+      <section class="panel separuh">
+        <h2 id="judul-bar"></h2>
+        <p class="sub" id="sub-bar"></p>
+        <ul id="legenda-bar" class="legenda"></ul>
+        <div class="kanvas k-bar"><canvas id="c-bar" role="img"></canvas></div>
+      </section>
+
+      <section class="panel separuh">
+        <h2 id="judul-radar"></h2>
+        <p class="sub" id="sub-radar"></p>
+        <ul id="legenda-radar" class="legenda"></ul>
+        <div class="kanvas k-radar"><canvas id="c-radar" role="img"></canvas></div>
+      </section>
+
+      <footer>
+        Sumber:
+        <a
+          href="https://www.bps.go.id/id/statistics-table/2/MTE1MCMy/jumlah-kunjungan-wisatawan-mancanegara-per-bulan-ke-indonesia-menurut-pintu-masuk--2017---sekarang.html"
+          >Badan Pusat Statistik</a
+        >. Data 2026 tersedia sampai Oktober.
+      </footer>
+    </main>
+
+    <div id="detail" class="detail" role="dialog" aria-labelledby="detail-judul" tabindex="-1" hidden></div>
+
+    <noscript>Dashboard ini memerlukan JavaScript.</noscript>
+    <script src="vendor/chart.umd.js"></script>
+    <script src="data/kunjungan.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
